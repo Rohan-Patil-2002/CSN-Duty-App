@@ -1,0 +1,114 @@
+.officer-attendance-page {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.off-att-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.off-att-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-left: 4px solid var(--navy-900);
+  border-radius: var(--radius-lg);
+  padding: 18px 20px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.off-att-card-main {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.off-att-card-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.off-att-kicker {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--navy-700);
+  margin-bottom: 2px;
+}
+
+.off-att-title {
+  margin: 0;
+  font-size: 17.5px;
+  font-weight: 700;
+  color: var(--navy-900);
+}
+
+.off-att-meta-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px 14px;
+}
+
+.off-att-meta-item {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.off-att-meta-item svg {
+  color: var(--navy-700);
+  flex-shrink: 0;
+}
+
+.off-att-meta-item strong {
+  color: var(--text-primary);
+}
+
+.off-att-action {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+}
+
+.off-att-present-btn {
+  background-color: var(--success-100) !important;
+  color: var(--success-700) !important;
+  border-color: #86efac !important;
+  opacity: 1 !important;
+  cursor: default !important;
+}
+
+@media (max-width: 960px) {
+  .off-att-card {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .off-att-meta-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .off-att-action {
+    justify-content: flex-end;
+    padding-top: 10px;
+    border-top: 1px solid var(--border-color);
+  }
+}
+
+@media (max-width: 600px) {
+  .off-att-meta-grid {
+    grid-template-columns: 1fr;
+  }
+}

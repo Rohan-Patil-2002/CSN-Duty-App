@@ -1,0 +1,278 @@
+.my-duties-page {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.myduty-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.myduty-section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.myduty-section-title {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--navy-900);
+}
+
+.myduty-count-pill {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+
+/* Today's Duty Cards */
+.myduty-today-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.myduty-today-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-left: 4px solid var(--navy-900);
+  border-radius: var(--radius-lg);
+  padding: 18px 20px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.myduty-today-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.myduty-kicker {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--navy-700);
+  margin-bottom: 2px;
+}
+
+.myduty-card-title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--navy-900);
+}
+
+.myduty-head-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.myduty-meta-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px 14px;
+  padding: 12px 14px;
+  background-color: var(--bg-subtle);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+}
+
+.myduty-meta-item {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.myduty-meta-item svg {
+  color: var(--navy-700);
+  flex-shrink: 0;
+}
+
+.myduty-meta-item strong {
+  color: var(--text-primary);
+}
+
+/* Team Block */
+.myduty-team-block {
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.myduty-team-block-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  background-color: var(--navy-50);
+  border-bottom: 1px solid var(--border-color);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--navy-900);
+}
+
+.myduty-you-badge {
+  display: inline-flex;
+  align-items: center;
+  margin-left: 8px;
+  padding: 1px 7px;
+  border-radius: 999px;
+  background-color: var(--navy-900);
+  color: #ffffff;
+  font-size: 10.5px;
+  font-weight: 700;
+}
+
+.myduty-phone-cell {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--text-secondary);
+}
+
+.myduty-no-others {
+  padding: 10px 14px;
+  font-size: 12.5px;
+  color: var(--text-muted);
+  background-color: var(--bg-subtle);
+  border-top: 1px solid var(--border-color);
+}
+
+/* Toolbar */
+.myduty-toolbar {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 14px 16px;
+  box-shadow: var(--shadow-sm);
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr 1fr auto;
+  gap: 10px;
+  align-items: center;
+}
+
+.myduty-search-wrap {
+  min-width: 0;
+}
+
+/* Details Modal */
+.myduty-modal-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.myduty-modal-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.myduty-modal-title {
+  margin: 0 0 4px;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--navy-900);
+}
+
+.myduty-modal-sub {
+  font-size: 12.5px;
+  color: var(--text-secondary);
+}
+
+.myduty-modal-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.myduty-kv {
+  padding: 10px 12px;
+  border-radius: var(--radius-md);
+  background-color: var(--bg-subtle);
+  border: 1px solid var(--border-color);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.myduty-kv-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11.5px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.myduty-desc-box {
+  padding: 12px;
+  border-radius: var(--radius-md);
+  background-color: var(--bg-subtle);
+  border: 1px solid var(--border-color);
+}
+
+.myduty-desc-box p {
+  margin: 6px 0 0;
+  font-size: 13.5px;
+  color: var(--text-primary);
+}
+
+.myduty-team-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.myduty-team-heading {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--navy-900);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+@media (max-width: 1100px) {
+  .myduty-toolbar {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .myduty-search-wrap {
+    grid-column: 1 / -1;
+  }
+  .myduty-meta-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .myduty-toolbar,
+  .myduty-meta-grid,
+  .myduty-modal-grid {
+    grid-template-columns: 1fr;
+  }
+}
